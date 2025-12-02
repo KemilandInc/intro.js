@@ -1,0 +1,1 @@
+console.log('My name is Kamal El-Mahmoud, I am 21 years of age and my favorite programming language is JavaScript');
